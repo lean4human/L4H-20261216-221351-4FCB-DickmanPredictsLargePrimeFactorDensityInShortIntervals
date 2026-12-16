@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-221351-4FCB-DickmanPredictsLargePrimeFactorDensityInShortIntervals",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "137b5cec2526a556da537c3b69fb96798d5b3e97db8741a19a840414200beb59",
+      "source": {
+        "revision": "6906e7380fc38b018e36a6afebdf5d748b66931f",
+        "path": "README.md",
+        "sha256": "f731f87d8408f4a854c705f16bfb2480de0a7c23f392856997b38daeb155d0c7",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Printed p. 272 (PDF p. 2), equation (3) and the sentence beginning “It seems certain that” after equation (2). The count is defined in the last paragraph of printed p. 271 (PDF p. 1).",
+        "prior_credit": "Erdős attributes the global smooth-number asymptotic in equation (2) to N. G. de Bruijn and others. Erdős gives bounds for the count in Theorems 1–3 and poses the short-interval asymptotic in equation (3).\n埃尔德什将式（2）的全局光滑数渐近公式归功于德布鲁因等人。他在定理 1–3 中给出计数的界，并在式（3）中提出短区间渐近猜想。"
+      },
+      "reading": {
+        "en": {
+          "statement": "For every fixed real $\\alpha>1$ and every sequence $n=n(k)$ of positive integers with $k\\to\\infty$ through integers and $\\log n(k)/\\log k\\to\\alpha$, does the proportion converge as follows?\n\n$$\n\\frac{f(n(k),k)}{k}\\longrightarrow 1-\\rho(\\alpha)\n$$\n\nEquivalently, does $f(n,k)=(1-\\rho(\\alpha)+o(1))k$ whenever $n=k^{\\alpha+o(1)}$?\n\nThe equivalent uniform formulation is as follows. For each fixed $\\alpha>1$ and each $\\varepsilon>0$, do there exist $\\delta>0$ and an integer $K\\ge 2$ such that for every pair of integers $k\\ge K$ and $n\\ge 1$ with $\\left|\\frac{\\log n}{\\log k}-\\alpha\\right|<\\delta$ the following bound holds?\n\n$$\n\\left|\\frac{f(n,k)}{k}-(1-\\rho(\\alpha))\\right|<\\varepsilon\n$$",
+          "title": "Erdős Problem 1184 on the Dickman prediction for integers with large prime factors in short intervals",
+          "value": "The target fixes the predicted local proportion for every sequence with a given limiting exponent. It makes the dependence on the exponent and the strict prime-factor threshold explicit, so that a proof or a counterexample can be checked against the same count."
+        },
+        "zh": {
+          "statement": "对每个固定实数 $\\alpha>1$，任取正整数序列 $n=n(k)$。当整数 $k\\to\\infty$ 时，若 $\\log n(k)/\\log k\\to\\alpha$，以下极限是否总成立？\n\n$$\n\\frac{f(n(k),k)}{k}\\longrightarrow 1-\\rho(\\alpha)\n$$\n\n等价地，当 $n=k^{\\alpha+o(1)}$ 时，是否有 $f(n,k)=(1-\\rho(\\alpha)+o(1))k$？\n\n等价的一致表述如下。对每个固定的 $\\alpha>1$ 和每个 $\\varepsilon>0$，是否存在 $\\delta>0$ 和整数 $K\\ge 2$，使得对于任意满足 $\\left|\\frac{\\log n}{\\log k}-\\alpha\\right|<\\delta$ 的整数 $k\\ge K$ 和 $n\\ge 1$，下列不等式均成立？\n\n$$\n\\left|\\frac{f(n,k)}{k}-(1-\\rho(\\alpha))\\right|<\\varepsilon\n$$",
+          "title": "埃尔德什第 1184 题关于短区间中含大素因子的整数比例的狄克曼猜想",
+          "value": "该命题固定任意给定极限指数下、所有起点序列所对应的局部比例，并明确指数的量词和素因子的严格阈值，使证明或反例都能按同一计数核验。"
+        }
+      }
+    }
+  }
 }
